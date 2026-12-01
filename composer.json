@@ -48,7 +48,12 @@
                 "name": "fas fa-signs-post",
                 "backgroundColor": "#0f766e",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/tags",
+                "fof/seo",
+                "linkrobins/wiki"
+            ]
         }
     },
     "require-dev": {
