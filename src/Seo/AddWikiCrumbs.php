@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Waymark\Seo;
+namespace ErnestDefoe\Waymark\Seo;
 
 use FoF\Seo\Breadcrumb\Crumb;
 use FoF\Seo\Event\PreparingPageMeta;

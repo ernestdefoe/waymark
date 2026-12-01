@@ -32,12 +32,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Waymark\\": "src/"
-        }
+            "ErnestDefoe\\Waymark\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Waymark\\Tests\\": "tests/"
+            "ErnestDefoe\\Waymark\\Tests\\": "tests/"
         }
     },
     "extra": {

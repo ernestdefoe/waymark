@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Waymark\Seo;
+namespace ErnestDefoe\Waymark\Seo;
 
 use Flarum\Frontend\Document;
 use Flarum\Http\UrlGenerator;

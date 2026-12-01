@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Waymark\Tests\integration\api;
+namespace ErnestDefoe\Waymark\Tests\integration\api;
 
 use Flarum\Testing\integration\TestCase;
 use PHPUnit\Framework\Attributes\Test;

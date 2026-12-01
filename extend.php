@@ -1,8 +1,8 @@
 <?php
 
-use Ernestdefoe\Waymark\Seo\AddWikiCrumbs;
-use Ernestdefoe\Waymark\Seo\AgreeWithWaymark;
-use Ernestdefoe\Waymark\Seo\BreadcrumbJsonLd;
+use ErnestDefoe\Waymark\Seo\AddWikiCrumbs;
+use ErnestDefoe\Waymark\Seo\AgreeWithWaymark;
+use ErnestDefoe\Waymark\Seo\BreadcrumbJsonLd;
 use Flarum\Extend;
 
 $extenders = [

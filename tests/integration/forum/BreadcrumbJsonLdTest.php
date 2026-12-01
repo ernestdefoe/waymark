@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Waymark\Tests\integration\forum;
+namespace ErnestDefoe\Waymark\Tests\integration\forum;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

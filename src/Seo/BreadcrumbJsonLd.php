@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Waymark\Seo;
+namespace ErnestDefoe\Waymark\Seo;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Extension\ExtensionManager;
