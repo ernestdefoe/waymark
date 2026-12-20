@@ -58,6 +58,22 @@
   opacity: 0.6;
 }
 
+// Core keeps --link-color at the light-mode primary in dark mode, about 3:1
+// on a dark page, so dark mode mixes the text colour in: the theme's hue stays
+// and every theme on the showcase reads at 4.5:1 or more. `html:not(#x-hi)`
+// outranks theme link rules there. Light mode keeps the plain rule below, so a
+// theme's own link colour (Bespoke light) still wins.
+html:not(#x-hi)[data-theme^="dark"] .Waymark-link {
+  color: color-mix(in srgb, var(--link-color, var(--primary-color)) 50%, var(--text-color, var(--body-color)));
+}
+
+// Core's muted colour is about 4.2:1 on its own page; a quarter of the text
+// colour lifts it past 4.5:1 in light and dark.
+html:not(#x-hi) .Waymark-current--section,
+html:not(#x-hi) .Waymark-moreButton {
+  color: color-mix(in srgb, var(--muted-color) 75%, var(--text-color, var(--body-color)));
+}
+
 .Waymark-link {
   color: var(--link-color, var(--primary-color));
   text-decoration: none;
@@ -79,7 +95,6 @@
 }
 
 .Waymark-current--section {
-  color: var(--muted-color);
   font-weight: normal;
 }
 
@@ -91,7 +106,6 @@
   padding: 0 0.3em;
   border: 0;
   background: none;
-  color: inherit;
   font: inherit;
   cursor: pointer;
   border-radius: 4px;
