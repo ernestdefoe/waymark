@@ -30,8 +30,8 @@
 
 .container .Waymark > .container {
   width: auto;
-  padding-left: 0;
-  padding-right: 0;
+  padding-inline-start: 0;
+  padding-inline-end: 0;
 }
 
 .Waymark-list {
@@ -138,7 +138,7 @@
 .Waymark--tabs {
   .Waymark-list {
     // The first tab's slant leans past the content edge; this keeps it inside.
-    margin-left: 6px;
+    margin-inline-start: 6px;
     row-gap: 6px;
   }
 
@@ -148,7 +148,7 @@
 
   .Waymark-crumb,
   .Waymark-more {
-    margin-right: 4px;
+    margin-inline-end: 4px;
     padding: 2px 10px;
     border-radius: 5px;
     background: var(--body-bg-light, var(--control-bg));
